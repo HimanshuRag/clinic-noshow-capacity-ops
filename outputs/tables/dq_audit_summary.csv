@@ -1,0 +1,17 @@
+check_order,check_name,affected_rows,note
+1,Total rows loaded,110527,"Expected 110,527"
+2,Distinct AppointmentID,110527,AppointmentID should be unique per row
+3,Duplicate AppointmentID values,0,Groups of AppointmentID occurring more than once
+4,Distinct PatientId,62299,Patients repeat across appointments
+5,Distinct neighbourhoods (clinic sites),81,Neighbourhood where the appointment takes place
+6,Negative Age,1,Age = -1; excluded from analysis population
+7,Age over 100,7,Age 102-115; implausible but retained and flagged
+8,Negative lead time (AppointmentDay before scheduling date),5,All recorded as No-show = Yes; excluded from analysis population
+9,"Handcap > 1 (disability count, not binary flag)",199,"Values 2, 3, 4 observed; treat Handcap as a count"
+10,Scheduled before 2016,62,Long-lead bookings scheduled in Nov-Dec 2015
+11,Saturday appointments,39,Sparse weekend operating day
+12,Sunday appointments,0,No Sunday appointments in extract
+13,Null values in key columns,0,Completeness check
+14,Unexpected No-show values,0,Domain check: Yes / No
+15,Unexpected SMS_received values,0,Domain check: 0 / 1
+16,Analysis population (lead time >= 0 and Age >= 0),110521,Rows used by 02_kpi_mart.sql and 03_simpsons_paradox_sms.sql

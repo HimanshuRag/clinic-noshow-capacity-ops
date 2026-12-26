@@ -1,0 +1,7 @@
+weekday,weekday_order,appointments,no_shows,no_show_rate_pct,operating_days,avg_appointments_per_operating_day,share_of_appointments_pct,operating_pattern
+Monday,1,22713,4689,20.64,5,4542.6,20.55,Regular weekday
+Tuesday,2,25638,5150,20.09,6,4273.0,23.2,Regular weekday
+Wednesday,3,25866,5092,19.69,6,4311.0,23.4,Regular weekday
+Thursday,4,17246,3337,19.35,4,4311.5,15.6,Regular weekday
+Friday,5,19019,4037,21.23,5,3803.8,17.21,Regular weekday
+Saturday,6,39,9,23.08,1,39.0,0.04,Sparse weekend day

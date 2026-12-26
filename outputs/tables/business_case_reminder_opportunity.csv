@@ -1,0 +1,5 @@
+lead_time_bucket,eligible_no_sms_appointments,no_sms_no_show_rate_pct,sms_no_show_rate_pct,observed_gap_pp,gross_addressable_no_shows
+4-7d,6868,27.11,23.97,3.14,215.66
+8-14d,5021,33.76,28.11,5.65,283.69
+15-30d,6851,36.87,29.8,7.07,484.37
+31+d,3968,37.53,30.2,7.33,290.85

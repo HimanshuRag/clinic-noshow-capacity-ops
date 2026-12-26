@@ -1,0 +1,7 @@
+lead_time_bucket,lead_time_bucket_order,no_sms_appointments,no_sms_no_shows,no_sms_no_show_rate_pct,sms_appointments,sms_no_shows,sms_no_show_rate_pct,sms_coverage_pct,sms_minus_no_sms_pp,sms_association
+Same-day (0d),1,38562,1792,4.65,0,0,,0.0,,No SMS sent in bucket (same-day bookings)
+1-3d,2,13769,3166,22.99,906,193,21.3,6.17,-1.69,SMS group lower no-show rate
+4-7d,3,6868,1862,27.11,10642,2551,23.97,60.78,-3.14,SMS group lower no-show rate
+8-14d,4,5021,1695,33.76,7004,1969,28.11,58.25,-5.65,SMS group lower no-show rate
+15-30d,5,6851,2526,36.87,10520,3135,29.8,60.56,-7.07,SMS group lower no-show rate
+31+d,6,3968,1489,37.53,6410,1936,30.2,61.77,-7.33,SMS group lower no-show rate

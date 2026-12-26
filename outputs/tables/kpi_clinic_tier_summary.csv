@@ -1,0 +1,4 @@
+rollout_tier,clinic_sites,appointments,no_shows,no_show_rate_pct,share_of_appointments_pct,share_of_no_shows_pct
+Tier 1 Priority Rollout,22,64392,13316,20.68,58.26,59.68
+Tier 2 Standard,43,44077,8582,19.47,39.88,38.46
+Tier 3 Low-Volume,16,2052,416,20.27,1.86,1.86

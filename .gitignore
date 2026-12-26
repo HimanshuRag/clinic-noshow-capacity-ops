@@ -1,0 +1,17 @@
+# Raw data (kept outside the repo or downloaded locally)
+data/*.csv
+*.csv.gz
+_raw/
+
+# Generated database
+outputs/*.db
+outputs/*.sqlite
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store

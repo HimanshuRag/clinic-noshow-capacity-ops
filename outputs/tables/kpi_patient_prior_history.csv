@@ -1,0 +1,5 @@
+history_segment,segment_order,appointments,no_shows,no_show_rate_pct,share_of_appointments_pct,avg_prior_appointments
+No prior completed visit,1,79642,17353,21.79,72.06,0.0
+"Prior visits, never missed",2,20966,2830,13.5,18.97,2.43
+Prior no-show rate below 50%,3,3379,551,16.31,3.06,10.3
+Prior no-show rate 50% or more,4,6534,1580,24.18,5.91,2.0

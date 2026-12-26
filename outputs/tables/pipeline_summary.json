@@ -1,0 +1,116 @@
+{
+  "raw_rows": 110527,
+  "raw_no_show_rate_pct": 20.19,
+  "dq": {
+    "Total rows loaded": 110527,
+    "Distinct AppointmentID": 110527,
+    "Duplicate AppointmentID values": 0,
+    "Distinct PatientId": 62299,
+    "Distinct neighbourhoods (clinic sites)": 81,
+    "Negative Age": 1,
+    "Age over 100": 7,
+    "Negative lead time (AppointmentDay before scheduling date)": 5,
+    "Handcap > 1 (disability count, not binary flag)": 199,
+    "Scheduled before 2016": 62,
+    "Saturday appointments": 39,
+    "Sunday appointments": 0,
+    "Null values in key columns": 0,
+    "Unexpected No-show values": 0,
+    "Unexpected SMS_received values": 0,
+    "Analysis population (lead time >= 0 and Age >= 0)": 110521
+  },
+  "date_range": {
+    "min_scheduled_date": "2015-11-10",
+    "max_scheduled_date": "2016-06-08",
+    "min_appointment_date": "2016-04-29",
+    "max_appointment_date": "2016-06-08",
+    "distinct_appointment_days": 27,
+    "weekend_appointment_days": 1,
+    "sparse_appointment_days": 1,
+    "weekend_appointments": 39
+  },
+  "kpi_overall": {
+    "appointments": 110521.0,
+    "no_shows": 22314.0,
+    "attended": 88207.0,
+    "no_show_rate_pct": 20.19,
+    "attendance_rate_pct": 79.81,
+    "distinct_patients": 62298.0,
+    "clinic_sites": 81.0,
+    "sms_received_appointments": 35482.0,
+    "sms_coverage_pct": 32.1,
+    "same_day_appointments": 38562.0,
+    "same_day_share_pct": 34.89,
+    "avg_lead_time_days": 10.18
+  },
+  "sms_paradox_verdict": {
+    "overall_no_sms_no_show_rate_pct": 16.7,
+    "overall_sms_no_show_rate_pct": 27.57,
+    "overall_sms_minus_no_sms_pp": 10.87,
+    "comparable_buckets": 5,
+    "buckets_sms_lower": 5,
+    "advance_no_sms_no_show_rate_pct": 29.44,
+    "advance_sms_no_show_rate_pct": 27.57,
+    "same_day_appointments": 38562,
+    "same_day_no_shows": 1792,
+    "same_day_no_show_rate_pct": 4.65,
+    "same_day_sms_received": 0,
+    "verdict": "Simpson's Paradox confirmed: SMS looks worse overall but is lower in every comparable lead-time bucket"
+  },
+  "sms_paradox_standardized": {
+    "comparison": "Advance bookings (lead time >= 1d), lead-time standardized",
+    "appointments": 71959,
+    "standardized_no_sms_rate_pct": 31.24,
+    "standardized_sms_rate_pct": 26.42,
+    "standardized_sms_minus_no_sms_pp": -4.82
+  },
+  "business_case": {
+    "eligible_total": 22708,
+    "gross_addressable_no_shows": 1274.57,
+    "advance_no_shows": 20522,
+    "scenarios": [
+      {
+        "scenario": "Low",
+        "assumption_label": "Illustrative Operational Assumptions",
+        "reminder_realisation_pct": 25.0,
+        "backfill_capture_pct": 10.0,
+        "illustrative_slot_value_brl": 40.0,
+        "targeted_reminder_slots_recovered": 318.6,
+        "backfill_pool_no_shows": 20203.4,
+        "waitlist_backfill_slots_recovered": 2020.3,
+        "total_slots_recovered": 2339.0,
+        "share_of_analysis_no_shows_pct": 10.48,
+        "recovered_slots_per_1000_appointments": 21.2,
+        "illustrative_capacity_value_brl": 93559.0
+      },
+      {
+        "scenario": "Base",
+        "assumption_label": "Illustrative Operational Assumptions",
+        "reminder_realisation_pct": 50.0,
+        "backfill_capture_pct": 20.0,
+        "illustrative_slot_value_brl": 60.0,
+        "targeted_reminder_slots_recovered": 637.3,
+        "backfill_pool_no_shows": 19884.7,
+        "waitlist_backfill_slots_recovered": 3976.9,
+        "total_slots_recovered": 4614.2,
+        "share_of_analysis_no_shows_pct": 20.68,
+        "recovered_slots_per_1000_appointments": 41.7,
+        "illustrative_capacity_value_brl": 276854.0
+      },
+      {
+        "scenario": "High",
+        "assumption_label": "Illustrative Operational Assumptions",
+        "reminder_realisation_pct": 75.0,
+        "backfill_capture_pct": 30.0,
+        "illustrative_slot_value_brl": 80.0,
+        "targeted_reminder_slots_recovered": 955.9,
+        "backfill_pool_no_shows": 19566.1,
+        "waitlist_backfill_slots_recovered": 5869.8,
+        "total_slots_recovered": 6825.7,
+        "share_of_analysis_no_shows_pct": 30.59,
+        "recovered_slots_per_1000_appointments": 61.8,
+        "illustrative_capacity_value_brl": 546060.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+appointments,no_shows,attended,no_show_rate_pct,attendance_rate_pct,distinct_patients,clinic_sites,sms_received_appointments,sms_coverage_pct,same_day_appointments,same_day_share_pct,avg_lead_time_days
+110521,22314,88207,20.19,79.81,62298,81,35482,32.1,38562,34.89,10.18

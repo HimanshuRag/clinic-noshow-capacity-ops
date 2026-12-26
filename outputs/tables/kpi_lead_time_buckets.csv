@@ -1,0 +1,7 @@
+lead_time_bucket,lead_time_bucket_order,appointments,no_shows,no_show_rate_pct,share_of_appointments_pct,share_of_no_shows_pct,sms_received_appointments,sms_coverage_pct,avg_lead_time_days
+Same-day (0d),1,38562,1792,4.65,34.89,8.03,0,0.0,0.0
+1-3d,2,14675,3359,22.89,13.28,15.05,906,6.17,1.8
+4-7d,3,17510,4413,25.2,15.84,19.78,10642,60.78,5.5
+8-14d,4,12025,3664,30.47,10.88,16.42,7004,58.25,11.1
+15-30d,5,17371,5661,32.59,15.72,25.37,10520,60.56,22.1
+31+d,6,10378,3425,33.0,9.39,15.35,6410,61.77,46.8

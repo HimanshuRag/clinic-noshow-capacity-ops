@@ -1,0 +1,2 @@
+overall_no_sms_no_show_rate_pct,overall_sms_no_show_rate_pct,overall_sms_minus_no_sms_pp,comparable_buckets,buckets_sms_lower,advance_no_sms_no_show_rate_pct,advance_sms_no_show_rate_pct,same_day_appointments,same_day_no_shows,same_day_no_show_rate_pct,same_day_sms_received,verdict
+16.7,27.57,10.87,5,5,29.44,27.57,38562,1792,4.65,0,Simpson's Paradox confirmed: SMS looks worse overall but is lower in every comparable lead-time bucket

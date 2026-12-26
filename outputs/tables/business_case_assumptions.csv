@@ -1,0 +1,9 @@
+item,value
+Label,Illustrative Operational Assumptions - not observed outcomes
+Reminder eligible cohort,"Lead time >= 4 days and SMS_received = 0: 22,708 appointments"
+Gross addressable no-shows,"Sum over 4-7d..31+d of eligible x observed within-bucket gap = 1,274.57"
+Reminder realisation Low/Base/High,25% / 50% / 75% of the observed within-bucket gap
+Backfill pool,"No-shows on advance bookings (lead time >= 1d) = 20,522, minus reminder-recovered slots"
+Backfill capture Low/Base/High,10% / 20% / 30% of the backfill pool
+Illustrative slot value Low/Base/High,"BRL 40 / 60 / 80 per recovered slot (assumption, no cost data in source)"
+Causality caveat,"SMS differences are observational associations, not measured causal effects"

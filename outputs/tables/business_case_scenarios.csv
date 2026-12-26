@@ -1,0 +1,4 @@
+scenario,assumption_label,reminder_realisation_pct,backfill_capture_pct,illustrative_slot_value_brl,targeted_reminder_slots_recovered,backfill_pool_no_shows,waitlist_backfill_slots_recovered,total_slots_recovered,share_of_analysis_no_shows_pct,recovered_slots_per_1000_appointments,illustrative_capacity_value_brl
+Low,Illustrative Operational Assumptions,25.0,10.0,40.0,318.6,20203.4,2020.3,2339.0,10.48,21.2,93559.0
+Base,Illustrative Operational Assumptions,50.0,20.0,60.0,637.3,19884.7,3976.9,4614.2,20.68,41.7,276854.0
+High,Illustrative Operational Assumptions,75.0,30.0,80.0,955.9,19566.1,5869.8,6825.7,30.59,61.8,546060.0

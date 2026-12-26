@@ -1,0 +1,7 @@
+appointment_bucket,bucket_order,patients,appointments,no_shows,pct_of_patients,pct_of_appointments,no_show_rate_pct
+1 appointment,1,37920,37920,7118,60.87,34.31,18.77
+2 appointments,2,13895,27790,5751,22.3,25.14,20.69
+3 appointments,3,5500,16500,3451,8.83,14.93,20.92
+4-5 appointments,4,3486,15063,3290,5.6,13.63,21.84
+6-10 appointments,5,1250,8862,1983,2.01,8.02,22.38
+11+ appointments,6,248,4392,726,0.4,3.97,16.53
